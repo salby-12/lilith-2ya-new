@@ -1,0 +1,477 @@
+https://botrix.live//api/public/leaderboard?platform=kick&user=lilith_2ya
+
+[{level: 22, watchtime: 7730, xp: 49990, points: 7730, name: "BG_Mehdiiix",…},…]
+0
+: 
+{level: 22, watchtime: 7730, xp: 49990, points: 7730, name: "BG_Mehdiiix",…}
+1
+: 
+{level: 21, watchtime: 7290, xp: 45130, points: 7290, name: "walid_el_05",…}
+2
+: 
+{level: 19, watchtime: 2740, xp: 36100, points: 2740, name: "Wa_malak18",…}
+3
+: 
+{level: 17, watchtime: 6670, xp: 31070, points: 6670, name: "red02",…}
+4
+: 
+{level: 14, watchtime: 4845, xp: 19770, points: 4845, name: "HSRAYAN99",…}
+5
+: 
+{level: 13, watchtime: 2590, xp: 17020, points: 2590, name: "hamzaxchliha",…}
+6
+: 
+{level: 11, watchtime: 1570, xp: 13310, points: 1570, name: "Salby_12", followage: -1}
+7
+: 
+{level: 10, watchtime: 3935, xp: 11440, points: 3935, name: "YOUNESSDD",…}
+8
+: 
+{level: 8, watchtime: 2590, xp: 7190, points: 2590, name: "rivox00",…}
+9
+: 
+{level: 8, watchtime: 1665, xp: 6790, points: 1665, name: "EGMomow",…}
+10
+: 
+{level: 7, watchtime: 1610, xp: 5450, points: 1610, name: "M4JIID",…}
+11
+: 
+{level: 7, watchtime: 1035, xp: 5310, points: 1035, name: "INOX99", followage: -1}
+12
+: 
+{level: 6, watchtime: 1010, xp: 4420, points: 1010, name: "C4_Sa4vd", followage: -1}
+13
+: 
+{level: 6, watchtime: 715, xp: 3730, points: 715, name: "GAS3OS",…}
+14
+: 
+{level: 5, watchtime: 680, xp: 3300, points: 680, name: "Apollo_lm", followage: -1}
+15
+: 
+{level: 5, watchtime: 9280, xp: 3170, points: 9280, name: "Frank_De_Santa",…}
+16
+: 
+{level: 5, watchtime: 825, xp: 3060, points: 825, name: "Tajeddinee07",…}
+17
+: 
+{level: 5, watchtime: 330, xp: 3040, points: 330, name: "adnane1478", followage: -1}
+18
+: 
+{level: 4, watchtime: 540, xp: 1910, points: 540, name: "Ayoubhamham", followage: -1}
+19
+: 
+{level: 4, watchtime: 375, xp: 1880, points: 375, name: "wissamxtn", followage: -1}
+
+or 
+[
+  {
+    "level": 22,
+    "watchtime": 7730,
+    "xp": 49990,
+    "points": 7730,
+    "name": "BG_Mehdiiix",
+    "followage": {
+      "date": "2026-04-05 16:50:58.000000"
+    }
+  },
+  {
+    "level": 21,
+    "watchtime": 7290,
+    "xp": 45130,
+    "points": 7290,
+    "name": "walid_el_05",
+    "followage": {
+      "date": "2026-04-05 23:07:57.000000"
+    }
+  },
+  {
+    "level": 19,
+    "watchtime": 2740,
+    "xp": 36100,
+    "points": 2740,
+    "name": "Wa_malak18",
+    "followage": {
+      "date": "2026-11-18 00:31:41.000000"
+    }
+  },
+  {
+    "level": 17,
+    "watchtime": 6670,
+    "xp": 31070,
+    "points": 6670,
+    "name": "red02",
+    "followage": {
+      "date": "2026-04-05 06:10:37.000000"
+    }
+  },
+  {
+    "level": 14,
+    "watchtime": 4845,
+    "xp": 19770,
+    "points": 4845,
+    "name": "HSRAYAN99",
+    "followage": {
+      "date": "2026-04-05 16:38:46.000000"
+    }
+  },
+  {
+    "level": 13,
+    "watchtime": 2590,
+    "xp": 17020,
+    "points": 2590,
+    "name": "hamzaxchliha",
+    "followage": {
+      "date": "2026-04-23 05:32:40.000000"
+    }
+  },
+  {
+    "level": 11,
+    "watchtime": 1570,
+    "xp": 13310,
+    "points": 1570,
+    "name": "Salby_12",
+    "followage": -1
+  },
+  {
+    "level": 10,
+    "watchtime": 3935,
+    "xp": 11440,
+    "points": 3935,
+    "name": "YOUNESSDD",
+    "followage": {
+      "date": "2026-02-19 00:14:17.000000"
+    }
+  },
+  {
+    "level": 8,
+    "watchtime": 2590,
+    "xp": 7190,
+    "points": 2590,
+    "name": "rivox00",
+    "followage": {
+      "date": "2026-04-09 10:11:42.226000"
+    }
+  },
+  {
+    "level": 8,
+    "watchtime": 1665,
+    "xp": 6790,
+    "points": 1665,
+    "name": "EGMomow",
+    "followage": {
+      "date": "2026-04-14 16:02:19.697000"
+    }
+  },
+  {
+    "level": 7,
+    "watchtime": 1610,
+    "xp": 5450,
+    "points": 1610,
+    "name": "M4JIID",
+    "followage": {
+      "date": "2026-04-17 19:54:09.849000"
+    }
+  },
+  {
+    "level": 7,
+    "watchtime": 1035,
+    "xp": 5310,
+    "points": 1035,
+    "name": "INOX99",
+    "followage": -1
+  },
+  {
+    "level": 6,
+    "watchtime": 1010,
+    "xp": 4420,
+    "points": 1010,
+    "name": "C4_Sa4vd",
+    "followage": -1
+  },
+  {
+    "level": 6,
+    "watchtime": 715,
+    "xp": 3730,
+    "points": 715,
+    "name": "GAS3OS",
+    "followage": {
+      "date": "2026-04-08 11:52:57.000000"
+    }
+  },
+  {
+    "level": 5,
+    "watchtime": 680,
+    "xp": 3300,
+    "points": 680,
+    "name": "Apollo_lm",
+    "followage": -1
+  },
+  {
+    "level": 5,
+    "watchtime": 9280,
+    "xp": 3170,
+    "points": 9280,
+    "name": "Frank_De_Santa",
+    "followage": {
+      "date": "2026-03-16 09:24:41.312000"
+    }
+  },
+  {
+    "level": 5,
+    "watchtime": 825,
+    "xp": 3060,
+    "points": 825,
+    "name": "Tajeddinee07",
+    "followage": {
+      "date": "2026-04-13 19:25:14.510000"
+    }
+  },
+  {
+    "level": 5,
+    "watchtime": 330,
+    "xp": 3040,
+    "points": 330,
+    "name": "adnane1478",
+    "followage": -1
+  },
+  {
+    "level": 4,
+    "watchtime": 540,
+    "xp": 1910,
+    "points": 540,
+    "name": "Ayoubhamham",
+    "followage": -1
+  },
+  {
+    "level": 4,
+    "watchtime": 375,
+    "xp": 1880,
+    "points": 375,
+    "name": "wissamxtn",
+    "followage": -1
+  }
+]
+
+
+https://discord.com/api/v9/invites/a4mNMBC2PA?with_counts=true&with_expiration=true&with_permissions=true&with_games=true
+
+{
+  "type": 0,
+  "code": "a4mNMBC2PA",
+  "inviter": {
+    "id": "991295010165235882",
+    "username": "whoknowsssss",
+    "avatar": "29bf64ec01b195eb1a87e464a274c65a",
+    "discriminator": "0",
+    "public_flags": 0,
+    "flags": 0,
+    "banner": null,
+    "accent_color": 0,
+    "global_name": "Lilith",
+    "avatar_decoration_data": null,
+    "collectibles": {
+      "nameplate": {
+        "sku_id": "1409983105577783410",
+        "asset": "nameplates/special_events_2/nitro_rocketfuel_nameplate/",
+        "label": "COLLECTIBLES_SEPTEMBER_2025_MARKETING_NAMEPLATE_A11Y",
+        "palette": "violet"
+      }
+    },
+    "display_name_styles": {
+      "font_id": 17,
+      "effect_id": 1,
+      "colors": []
+    },
+    "banner_color": "#000000",
+    "clan": {
+      "identity_guild_id": "488314532020879370",
+      "identity_enabled": true,
+      "tag": "ELYS",
+      "badge": "22957f5661c149eefe1ba25d2bec7060"
+    },
+    "primary_guild": {
+      "identity_guild_id": "488314532020879370",
+      "identity_enabled": true,
+      "tag": "ELYS",
+      "badge": "22957f5661c149eefe1ba25d2bec7060"
+    }
+  },
+  "expires_at": null,
+  "id": "1494433004813025400",
+  "guild": {
+    "id": "1477405822416982018",
+    "name": "Lilith_2ya",
+    "splash": null,
+    "banner": null,
+    "description": null,
+    "icon": "4472b432213fa6f44a618fd6acbc23d0",
+    "features": [
+      "TIERLESS_BOOSTING",
+      "SOUNDBOARD",
+      "NEWS",
+      "COMMUNITY"
+    ],
+    "verification_level": 2,
+    "vanity_url_code": null,
+    "nsfw_level": 0,
+    "nsfw": false,
+    "premium_subscription_count": 1,
+    "premium_tier": 0
+  },
+  "guild_id": "1477405822416982018",
+  "channel": {
+    "id": "1485476444715876534",
+    "type": 0,
+    "name": "📺┃𝚔𝚒𝚌𝚔"
+  },
+  "profile": {
+    "id": "1477405822416982018",
+    "name": "Lilith_2ya",
+    "icon_hash": "4472b432213fa6f44a618fd6acbc23d0",
+    "member_count": 447,
+    "online_count": 69,
+    "description": null,
+    "brand_color_primary": "#ff1c90",
+    "banner_hash": null,
+    "game_application_ids": [
+      "1402418440685486130",
+      "700136079562375258",
+      "1432419613165228174",
+      "1402418714716143646"
+    ],
+    "game_activity": {
+      "700136079562375258": {
+        "activity_level": 2,
+        "activity_score": 185
+      },
+      "1402418714716143646": {
+        "activity_level": 1,
+        "activity_score": 21
+      }
+    },
+    "games": [
+      {
+        "id": "1402418440685486130",
+        "name": "Among Us",
+        "icon_hash": "e6cf30ebdaf6e657f636f391b29f06f8",
+        "media": {
+          "cover_url": "https://images-ext-1.discordapp.net/external/vwjJ-pK7-GEXq_yHs8oOoJ5Zplu_7VP8dZIZEnW6jLQ/https/images.igdb.com/igdb/image/upload/t_cover_big/co6kqt.jpg",
+          "icon": {
+            "type": "hash",
+            "value": "e6cf30ebdaf6e657f636f391b29f06f8"
+          },
+          "cover": {
+            "type": "url",
+            "value": "https://images-ext-1.discordapp.net/external/vwjJ-pK7-GEXq_yHs8oOoJ5Zplu_7VP8dZIZEnW6jLQ/https/images.igdb.com/igdb/image/upload/t_cover_big/co6kqt.jpg"
+          }
+        }
+      },
+      {
+        "id": "700136079562375258",
+        "name": "VALORANT",
+        "icon_hash": "11f81959f4fdd76ca6c39c59eac256c1",
+        "media": {
+          "cover_hash": "9c55c3dbef3b1621d17ee32dc7765dcc",
+          "icon": {
+            "type": "hash",
+            "value": "11f81959f4fdd76ca6c39c59eac256c1"
+          },
+          "cover": {
+            "type": "hash",
+            "value": "9c55c3dbef3b1621d17ee32dc7765dcc"
+          }
+        }
+      },
+      {
+        "id": "1432419613165228174",
+        "name": "ARC Raiders",
+        "icon_hash": "7ce8aa26a0dd472740eebeb9c25e6577",
+        "media": {
+          "cover_url": "https://images-ext-1.discordapp.net/external/VhN78B3eWKBk9I6Sc7AfuqPw3RXp34hvQmYwHojgd5c/https/images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg",
+          "icon": {
+            "type": "hash",
+            "value": "7ce8aa26a0dd472740eebeb9c25e6577"
+          },
+          "cover": {
+            "type": "url",
+            "value": "https://images-ext-1.discordapp.net/external/VhN78B3eWKBk9I6Sc7AfuqPw3RXp34hvQmYwHojgd5c/https/images.igdb.com/igdb/image/upload/t_cover_big/co9rk1.jpg"
+          }
+        }
+      },
+      {
+        "id": "1402418714716143646",
+        "name": "Grand Theft Auto V Legacy",
+        "icon_hash": "b77111108195cd5e4dd2011dd39bf67d",
+        "media": {
+          "cover_hash": "ea4a2a28cc6b89408d4829f8dc9cdac5",
+          "icon": {
+            "type": "hash",
+            "value": "b77111108195cd5e4dd2011dd39bf67d"
+          },
+          "cover": {
+            "type": "hash",
+            "value": "ea4a2a28cc6b89408d4829f8dc9cdac5"
+          }
+        }
+      }
+    ],
+    "tag": "2YA",
+    "badge": 7,
+    "badge_color_primary": "#ff1c90",
+    "badge_color_secondary": "#ff7fc0",
+    "badge_hash": "ec60c5e6d1f14d3bbff586e2e0b9e54e",
+    "traits": [],
+    "features": [
+      "COMMUNITY"
+    ],
+    "visibility": 1,
+    "custom_banner_hash": null,
+    "premium_subscription_count": 1,
+    "premium_tier": 0
+  },
+  "approximate_member_count": 447,
+  "approximate_presence_count": 69,
+  "is_nickname_changeable": false
+}
+play sound
+
+
+https://kick.com/emotes/lilith_2ya
+
+
+
+https://kick.com/api/v2/channels/lilith_2ya/info
+
+
+
+
+https://web.kick.com/api/v1/channels/63886995/videos
+
+
+https://web.kick.com/api/v1/channels/63886995/clips?sort=views&time=all
+
+
+
+https://web.kick.com/api/v1/channels/63886995/recent-categories
+
+
+https://web.kick.com/api/v1/channels/63886995/subscriptions/leaderboard
+
+
+
+
+https://web.kick.com/api/v1/kicks/63886995/leaderboard
+
+
+
+https://web.kick.com/api/v1/chat/63886995/history
+
+
+https://kick.com/api/v2/channels/lilith_2ya/predictions/latest
+
+
+
+https://www.instagram.com/lilith_2ya/
+
+https://kick.com/lilith_2ya
+
